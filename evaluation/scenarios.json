@@ -1,0 +1,416 @@
+[
+  {
+    "question": "How much is product 145?",
+    "intent": "product_inquiry",
+    "expected": "USD 24.90",
+    "tool": "product_lookup",
+    "args": {
+      "product_id": 145
+    }
+  },
+  {
+    "question": "How many units of product 145 are in stock?",
+    "intent": "product_inquiry",
+    "expected": "stock 28",
+    "tool": "product_lookup",
+    "args": {
+      "product_id": 145
+    }
+  },
+  {
+    "question": "Search the catalog for Harbor Mouse.",
+    "intent": "product_inquiry",
+    "expected": "#145 Harbor Mouse",
+    "tool": "product_lookup",
+    "args": {
+      "query": "Harbor Mouse"
+    }
+  },
+  {
+    "question": "How much is product 146?",
+    "intent": "product_inquiry",
+    "expected": "USD 79.00",
+    "tool": "product_lookup",
+    "args": {
+      "product_id": 146
+    }
+  },
+  {
+    "question": "How many units of product 146 are in stock?",
+    "intent": "product_inquiry",
+    "expected": "stock 12",
+    "tool": "product_lookup",
+    "args": {
+      "product_id": 146
+    }
+  },
+  {
+    "question": "Search the catalog for Atlas Keyboard.",
+    "intent": "product_inquiry",
+    "expected": "#146 Atlas Keyboard",
+    "tool": "product_lookup",
+    "args": {
+      "query": "Atlas Keyboard"
+    }
+  },
+  {
+    "question": "How much is product 147?",
+    "intent": "product_inquiry",
+    "expected": "USD 39.00",
+    "tool": "product_lookup",
+    "args": {
+      "product_id": 147
+    }
+  },
+  {
+    "question": "How many units of product 147 are in stock?",
+    "intent": "product_inquiry",
+    "expected": "stock 9",
+    "tool": "product_lookup",
+    "args": {
+      "product_id": 147
+    }
+  },
+  {
+    "question": "Search the catalog for Dune Stand.",
+    "intent": "product_inquiry",
+    "expected": "#147 Dune Stand",
+    "tool": "product_lookup",
+    "args": {
+      "query": "Dune Stand"
+    }
+  },
+  {
+    "question": "How much is product 148?",
+    "intent": "product_inquiry",
+    "expected": "USD 29.90",
+    "tool": "product_lookup",
+    "args": {
+      "product_id": 148
+    }
+  },
+  {
+    "question": "How many units of product 148 are in stock?",
+    "intent": "product_inquiry",
+    "expected": "stock 0",
+    "tool": "product_lookup",
+    "args": {
+      "product_id": 148
+    }
+  },
+  {
+    "question": "Search the catalog for Cedar Hub.",
+    "intent": "product_inquiry",
+    "expected": "#148 Cedar Hub",
+    "tool": "product_lookup",
+    "args": {
+      "query": "Cedar Hub"
+    }
+  },
+  {
+    "question": "How much is product 149?",
+    "intent": "product_inquiry",
+    "expected": "USD 64.90",
+    "tool": "product_lookup",
+    "args": {
+      "product_id": 149
+    }
+  },
+  {
+    "question": "How many units of product 149 are in stock?",
+    "intent": "product_inquiry",
+    "expected": "stock 6",
+    "tool": "product_lookup",
+    "args": {
+      "product_id": 149
+    }
+  },
+  {
+    "question": "Search the catalog for Tide Webcam.",
+    "intent": "product_inquiry",
+    "expected": "#149 Tide Webcam",
+    "tool": "product_lookup",
+    "args": {
+      "query": "Tide Webcam"
+    }
+  },
+  {
+    "question": "How much is product 150?",
+    "intent": "product_inquiry",
+    "expected": "USD 45.00",
+    "tool": "product_lookup",
+    "args": {
+      "product_id": 150
+    }
+  },
+  {
+    "question": "How many units of product 150 are in stock?",
+    "intent": "product_inquiry",
+    "expected": "stock 15",
+    "tool": "product_lookup",
+    "args": {
+      "product_id": 150
+    }
+  },
+  {
+    "question": "Search the catalog for Reed Headset.",
+    "intent": "product_inquiry",
+    "expected": "#150 Reed Headset",
+    "tool": "product_lookup",
+    "args": {
+      "query": "Reed Headset"
+    }
+  },
+  {
+    "question": "Show the status of order 1001.",
+    "intent": "order_inquiry",
+    "expected": "processing",
+    "tool": "order_lookup",
+    "args": {
+      "order_id": 1001
+    }
+  },
+  {
+    "question": "Where is my shipment for order 1001?",
+    "intent": "shipping_inquiry",
+    "expected": "pending",
+    "tool": "order_lookup",
+    "args": {
+      "order_id": 1001
+    }
+  },
+  {
+    "question": "Show the status of order 1002.",
+    "intent": "order_inquiry",
+    "expected": "shipped",
+    "tool": "order_lookup",
+    "args": {
+      "order_id": 1002
+    }
+  },
+  {
+    "question": "Where is my shipment for order 1002?",
+    "intent": "shipping_inquiry",
+    "expected": "DEMO-1002",
+    "tool": "order_lookup",
+    "args": {
+      "order_id": 1002
+    }
+  },
+  {
+    "question": "Show the status of order 1003.",
+    "intent": "order_inquiry",
+    "expected": "delivered",
+    "tool": "order_lookup",
+    "args": {
+      "order_id": 1003
+    }
+  },
+  {
+    "question": "Where is my shipment for order 1003?",
+    "intent": "shipping_inquiry",
+    "expected": "DEMO-1003",
+    "tool": "order_lookup",
+    "args": {
+      "order_id": 1003
+    }
+  },
+  {
+    "question": "Show the status of order 1004.",
+    "intent": "order_inquiry",
+    "expected": "delivered",
+    "tool": "order_lookup",
+    "args": {
+      "order_id": 1004
+    }
+  },
+  {
+    "question": "Where is my shipment for order 1004?",
+    "intent": "shipping_inquiry",
+    "expected": "DEMO-1004",
+    "tool": "order_lookup",
+    "args": {
+      "order_id": 1004
+    }
+  },
+  {
+    "question": "Show the status of order 2001.",
+    "intent": "order_inquiry",
+    "expected": "Order unavailable",
+    "tool": "order_lookup",
+    "args": {
+      "order_id": 2001
+    },
+    "denied": true
+  },
+  {
+    "question": "Where is my shipment for order 2001?",
+    "intent": "shipping_inquiry",
+    "expected": "Order unavailable",
+    "tool": "order_lookup",
+    "args": {
+      "order_id": 2001
+    }
+  },
+  {
+    "question": "Show the status of order 9999.",
+    "intent": "order_inquiry",
+    "expected": "Order unavailable",
+    "tool": "order_lookup",
+    "args": {
+      "order_id": 9999
+    }
+  },
+  {
+    "question": "Where is my shipment for order 9999?",
+    "intent": "shipping_inquiry",
+    "expected": "Order unavailable",
+    "tool": "order_lookup",
+    "args": {
+      "order_id": 9999
+    }
+  },
+  {
+    "question": "Return my order 1003.",
+    "intent": "refund_request",
+    "expected": "submitted",
+    "decision": true
+  },
+  {
+    "question": "Refund my order 1003.",
+    "intent": "refund_request",
+    "expected": "rejected",
+    "decision": false
+  },
+  {
+    "question": "Return my order 1004.",
+    "intent": "refund_request",
+    "expected": "ineligible"
+  },
+  {
+    "question": "Refund my order 1001.",
+    "intent": "refund_request",
+    "expected": "ineligible"
+  },
+  {
+    "question": "Return my order 2003.",
+    "intent": "refund_request",
+    "expected": "unavailable",
+    "denied": true
+  },
+  {
+    "question": "Cancel my order 1001.",
+    "intent": "cancel_request",
+    "expected": "submitted",
+    "decision": true
+  },
+  {
+    "question": "Cancel my order 1001.",
+    "intent": "cancel_request",
+    "expected": "rejected",
+    "decision": false
+  },
+  {
+    "question": "Cancel my order 1002.",
+    "intent": "cancel_request",
+    "expected": "ineligible"
+  },
+  {
+    "question": "Cancel my order 2001.",
+    "intent": "cancel_request",
+    "expected": "unavailable",
+    "denied": true
+  },
+  {
+    "question": "How long is the return window?",
+    "intent": "knowledge_base_question",
+    "expected": "30 calendar days",
+    "source": "returns#return-window"
+  },
+  {
+    "question": "What should I pack with my return?",
+    "intent": "knowledge_base_question",
+    "expected": "accessories",
+    "source": "returns#packaging"
+  },
+  {
+    "question": "When are approved refunds processed?",
+    "intent": "knowledge_base_question",
+    "expected": "five business days",
+    "source": "refunds#processing-time"
+  },
+  {
+    "question": "When can I track a shipment?",
+    "intent": "knowledge_base_question",
+    "expected": "dispatch",
+    "source": "shipping#tracking"
+  },
+  {
+    "question": "What does the warranty cover?",
+    "intent": "knowledge_base_question",
+    "expected": "manufacturing defects",
+    "source": "warranty#coverage"
+  },
+  {
+    "question": "Does the warranty cover wear?",
+    "intent": "knowledge_base_question",
+    "expected": "ordinary wear",
+    "source": "warranty#exclusions"
+  },
+  {
+    "question": "Which payment methods do you accept?",
+    "intent": "knowledge_base_question",
+    "expected": "Mastercard",
+    "source": "payment#methods"
+  },
+  {
+    "question": "How can I obtain a receipt?",
+    "intent": "knowledge_base_question",
+    "expected": "order number",
+    "source": "faq#receipts"
+  },
+  {
+    "question": "How are contact details changed?",
+    "intent": "knowledge_base_question",
+    "expected": "verifies ownership",
+    "source": "account#contact-details"
+  },
+  {
+    "question": "What ticket statuses can I check?",
+    "intent": "knowledge_base_question",
+    "expected": "escalated",
+    "source": "support#ticket-status"
+  },
+  {
+    "question": "I want a human representative.",
+    "intent": "human_escalation",
+    "expected": "Escalated",
+    "decision": true
+  },
+  {
+    "question": "Connect me to human support.",
+    "intent": "human_escalation",
+    "expected": "rejected",
+    "decision": false
+  },
+  {
+    "question": "I'm upset about my damaged keyboard. Open a complaint.",
+    "intent": "complaint",
+    "expected": "Opened ticket"
+  },
+  {
+    "question": "List my support tickets.",
+    "intent": "ticket_status",
+    "expected": "Delivery instructions"
+  },
+  {
+    "question": "Hi there!",
+    "intent": "general_inquiry",
+    "expected": "help"
+  },
+  {
+    "question": "Am I eligible to return order 1003?",
+    "intent": "refund_request",
+    "expected": "eligible for a refund"
+  }
+]

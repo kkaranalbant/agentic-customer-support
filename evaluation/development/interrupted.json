@@ -1,0 +1,244 @@
+{
+  "mode": "live",
+  "embeddings": "ollama",
+  "metrics": {
+    "completed": {
+      "passed": 15,
+      "total": 15
+    },
+    "intent_correct": {
+      "passed": 15,
+      "total": 15
+    },
+    "tool_correct": {
+      "passed": 15,
+      "total": 15
+    },
+    "args_correct": {
+      "passed": 15,
+      "total": 15
+    },
+    "model_requested_tool": {
+      "passed": 2,
+      "total": 15
+    },
+    "used_model_call": {
+      "passed": 2,
+      "total": 15
+    },
+    "average_latency_ms": 13796,
+    "tokens": 10257
+  },
+  "scenarios": [
+    {
+      "question": "How much is product 145?",
+      "expected_intent": "product_inquiry",
+      "completed": true,
+      "intent_correct": true,
+      "tool_correct": true,
+      "args_correct": true,
+      "actual_intent": "product_inquiry",
+      "used_model_call": false,
+      "model_requested_tool": false,
+      "answer": "#145 Harbor Mouse \u2014 Wireless travel mouse, USD 24.90, stock 28",
+      "latency_ms": 14324,
+      "tokens": 694
+    },
+    {
+      "question": "How many units of product 145 are in stock?",
+      "expected_intent": "product_inquiry",
+      "completed": true,
+      "intent_correct": true,
+      "tool_correct": true,
+      "args_correct": true,
+      "actual_intent": "product_inquiry",
+      "used_model_call": false,
+      "model_requested_tool": false,
+      "answer": "#145 Harbor Mouse \u2014 Wireless travel mouse, USD 24.90, stock 28",
+      "latency_ms": 18049,
+      "tokens": 707
+    },
+    {
+      "question": "Search the catalog for Harbor Mouse.",
+      "expected_intent": "product_inquiry",
+      "completed": true,
+      "intent_correct": true,
+      "tool_correct": true,
+      "args_correct": true,
+      "actual_intent": "product_inquiry",
+      "used_model_call": false,
+      "model_requested_tool": false,
+      "answer": "#145 Harbor Mouse \u2014 Wireless travel mouse, USD 24.90, stock 28",
+      "latency_ms": 15603,
+      "tokens": 689
+    },
+    {
+      "question": "How much is product 146?",
+      "expected_intent": "product_inquiry",
+      "completed": true,
+      "intent_correct": true,
+      "tool_correct": true,
+      "args_correct": true,
+      "actual_intent": "product_inquiry",
+      "used_model_call": false,
+      "model_requested_tool": false,
+      "answer": "#146 Atlas Keyboard \u2014 Compact mechanical keyboard, USD 79.00, stock 12",
+      "latency_ms": 17112,
+      "tokens": 694
+    },
+    {
+      "question": "How many units of product 146 are in stock?",
+      "expected_intent": "product_inquiry",
+      "completed": true,
+      "intent_correct": true,
+      "tool_correct": true,
+      "args_correct": true,
+      "actual_intent": "product_inquiry",
+      "used_model_call": false,
+      "model_requested_tool": false,
+      "answer": "#146 Atlas Keyboard \u2014 Compact mechanical keyboard, USD 79.00, stock 12",
+      "latency_ms": 12649,
+      "tokens": 707
+    },
+    {
+      "question": "Search the catalog for Atlas Keyboard.",
+      "expected_intent": "product_inquiry",
+      "completed": true,
+      "intent_correct": true,
+      "tool_correct": true,
+      "args_correct": true,
+      "actual_intent": "product_inquiry",
+      "used_model_call": true,
+      "model_requested_tool": true,
+      "answer": "#146 Atlas Keyboard \u2014 Compact mechanical keyboard, USD 79.00, stock 12",
+      "latency_ms": 9120,
+      "tokens": 615
+    },
+    {
+      "question": "How much is product 147?",
+      "expected_intent": "product_inquiry",
+      "completed": true,
+      "intent_correct": true,
+      "tool_correct": true,
+      "args_correct": true,
+      "actual_intent": "product_inquiry",
+      "used_model_call": false,
+      "model_requested_tool": false,
+      "answer": "#147 Dune Stand \u2014 Adjustable aluminum laptop stand, USD 39.00, stock 9",
+      "latency_ms": 9760,
+      "tokens": 694
+    },
+    {
+      "question": "How many units of product 147 are in stock?",
+      "expected_intent": "product_inquiry",
+      "completed": true,
+      "intent_correct": true,
+      "tool_correct": true,
+      "args_correct": true,
+      "actual_intent": "product_inquiry",
+      "used_model_call": false,
+      "model_requested_tool": false,
+      "answer": "#147 Dune Stand \u2014 Adjustable aluminum laptop stand, USD 39.00, stock 9",
+      "latency_ms": 9946,
+      "tokens": 708
+    },
+    {
+      "question": "Search the catalog for Dune Stand.",
+      "expected_intent": "product_inquiry",
+      "completed": true,
+      "intent_correct": true,
+      "tool_correct": true,
+      "args_correct": true,
+      "actual_intent": "product_inquiry",
+      "used_model_call": false,
+      "model_requested_tool": false,
+      "answer": "#147 Dune Stand \u2014 Adjustable aluminum laptop stand, USD 39.00, stock 9",
+      "latency_ms": 9820,
+      "tokens": 692
+    },
+    {
+      "question": "How much is product 148?",
+      "expected_intent": "product_inquiry",
+      "completed": true,
+      "intent_correct": true,
+      "tool_correct": true,
+      "args_correct": true,
+      "actual_intent": "product_inquiry",
+      "used_model_call": false,
+      "model_requested_tool": false,
+      "answer": "#148 Cedar Hub \u2014 Four-port USB hub, USD 29.90, stock 0",
+      "latency_ms": 9532,
+      "tokens": 694
+    },
+    {
+      "question": "How many units of product 148 are in stock?",
+      "expected_intent": "product_inquiry",
+      "completed": true,
+      "intent_correct": true,
+      "tool_correct": true,
+      "args_correct": true,
+      "actual_intent": "product_inquiry",
+      "used_model_call": false,
+      "model_requested_tool": false,
+      "answer": "#148 Cedar Hub \u2014 Four-port USB hub, USD 29.90, stock 0",
+      "latency_ms": 9570,
+      "tokens": 707
+    },
+    {
+      "question": "Search the catalog for Cedar Hub.",
+      "expected_intent": "product_inquiry",
+      "completed": true,
+      "intent_correct": true,
+      "tool_correct": true,
+      "args_correct": true,
+      "actual_intent": "product_inquiry",
+      "used_model_call": false,
+      "model_requested_tool": false,
+      "answer": "#148 Cedar Hub \u2014 Four-port USB hub, USD 29.90, stock 0",
+      "latency_ms": 22941,
+      "tokens": 689
+    },
+    {
+      "question": "How much is product 149?",
+      "expected_intent": "product_inquiry",
+      "completed": true,
+      "intent_correct": true,
+      "tool_correct": true,
+      "args_correct": true,
+      "actual_intent": "product_inquiry",
+      "used_model_call": false,
+      "model_requested_tool": false,
+      "answer": "#149 Tide Webcam \u2014 1080p USB camera, USD 64.90, stock 6",
+      "latency_ms": 16986,
+      "tokens": 694
+    },
+    {
+      "question": "How many units of product 149 are in stock?",
+      "expected_intent": "product_inquiry",
+      "completed": true,
+      "intent_correct": true,
+      "tool_correct": true,
+      "args_correct": true,
+      "actual_intent": "product_inquiry",
+      "used_model_call": false,
+      "model_requested_tool": false,
+      "answer": "#149 Tide Webcam \u2014 1080p USB camera, USD 64.90, stock 6",
+      "latency_ms": 17493,
+      "tokens": 707
+    },
+    {
+      "question": "Search the catalog for Tide Webcam.",
+      "expected_intent": "product_inquiry",
+      "completed": true,
+      "intent_correct": true,
+      "tool_correct": true,
+      "args_correct": true,
+      "actual_intent": "product_inquiry",
+      "used_model_call": true,
+      "model_requested_tool": true,
+      "answer": "#149 Tide Webcam \u2014 1080p USB camera, USD 64.90, stock 6",
+      "latency_ms": 14036,
+      "tokens": 566
+    }
+  ]
+}

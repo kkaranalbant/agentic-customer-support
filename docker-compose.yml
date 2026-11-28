@@ -1,0 +1,56 @@
+x-app: &app
+  build: .
+  image: harbor-support:local
+  env_file: .env
+  environment:
+    DATABASE_URL: postgresql+psycopg://support:${POSTGRES_PASSWORD:?Run init_env first}@db/support
+    HF_HOME: /home/support/.cache/huggingface
+  extra_hosts:
+    - "host.docker.internal:host-gateway"
+  volumes:
+    - models:/home/support/.cache
+
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_USER: support
+      POSTGRES_DB: support
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run init_env first}
+    volumes:
+      - data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U support -d support"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  init:
+    <<: *app
+    depends_on:
+      db:
+        condition: service_healthy
+    command: ["sh", "-ec", "alembic upgrade head && python -m app.manage seed && python -m app.manage ingest"]
+  backend:
+    <<: *app
+    depends_on:
+      init:
+        condition: service_completed_successfully
+    ports: ["127.0.0.1:8000:8000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/ready', timeout=4)"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+  frontend:
+    build: .
+    image: harbor-support:local
+    command: ["streamlit", "run", "frontend/dashboard.py", "--server.address=0.0.0.0"]
+    environment:
+      API_URL: http://backend:8000
+    ports: ["127.0.0.1:8501:8501"]
+    depends_on:
+      backend:
+        condition: service_healthy
+volumes:
+  data:
+  models:

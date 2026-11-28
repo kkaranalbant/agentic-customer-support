@@ -1,0 +1,9 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+.streamlit/secrets.toml
+evaluation/local*.json
+.ruff_cache/
